@@ -1,51 +1,34 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="es" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yakana Space — Open Source Roadmap</title>
-    <meta name="description" content="Explore the open-source roadmap of Yakana Space: decentralizing, indexing, and peer-validating scientific outreach.">
+    <title>Yakana Space — Hoja de Ruta Open Source</title>
+    <meta name="description" content="Explora la hoja de ruta open source de Yakana Space: descentralizar, indexar y validar por pares la divulgación científica.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="canonical" href="https://yakana.space/roadmap.html">
+
+    <!-- Open Graph / Twitter Card -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Yakana Space">
+    <meta property="og:title" content="Yakana Space — Hoja de Ruta Open Source">
+    <meta property="og:description" content="Explora la hoja de ruta open source de Yakana Space: descentralizar, indexar y validar por pares la divulgación científica.">
+    <meta property="og:url" content="https://yakana.space/roadmap.html">
+    <meta property="og:image" content="https://yakana.space/og-image.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="Yakana Space — Open Source Roadmap">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Yakana Space — Hoja de Ruta Open Source">
+    <meta name="twitter:description" content="Explora la hoja de ruta open source de Yakana Space: descentralizar, indexar y validar por pares la divulgación científica.">
+    <meta name="twitter:image" content="https://yakana.space/og-image.jpg">
 
     <!-- Google Fonts: Space Grotesk (Headings), Inter (Body), JetBrains Mono (Coordinates & Badges) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- Tailwind Custom Design Tokens -->
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        display: ['Space Grotesk', 'system-ui', 'sans-serif'],
-                        sans: ['Inter', 'system-ui', 'sans-serif'],
-                        mono: ['JetBrains Mono', 'monospace'],
-                    },
-                    colors: {
-                        cosmic: {
-                            950: '#07090f',
-                            900: '#0b101b',
-                            850: '#101726',
-                            800: '#162033',
-                            700: '#24324d',
-                        },
-                        starlight: {
-                            300: '#f3d58d',
-                            400: '#d4a853',
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        html {
-            scrollbar-gutter: stable;
-        }
-    </style>
+    <!-- Precompiled Tailwind CSS -->
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body class="bg-cosmic-950 text-slate-100 font-sans antialiased selection:bg-cyan-500/30 selection:text-cyan-100 overflow-x-hidden min-h-screen min-h-[100dvh] flex flex-col">
 
@@ -85,7 +68,7 @@
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16">
                 <!-- Brand Logo linking to index.html -->
-                <a href="index.html" class="flex items-center gap-2.5 group focus:outline-none">
+                <a href="index.html" class="flex items-center gap-2.5 group rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400/75">
                     <div class="w-8 h-8 rounded-lg bg-cosmic-900 border border-slate-800 flex items-center justify-center group-hover:border-starlight-400/60 transition-colors">
                         <!-- Minimalist Yakana Dark Constellation SVG Icon -->
                         <svg class="w-4 h-4 text-starlight-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
@@ -101,7 +84,7 @@
 
                 <!-- Desktop Navigation Links -->
                 <nav class="hidden md:flex items-center gap-7 text-sm text-slate-400" aria-label="Main navigation">
-                    <a href="index.html" class="hover:text-slate-100 transition-colors" data-i18n="nav_home">Home</a>
+                    <a href="index.html" class="hover:text-slate-100 transition-colors" data-i18n="nav_home">Inicio</a>
                     <a href="https://github.com/yakanaspace" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-slate-100 transition-colors">
                         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                             <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
@@ -118,17 +101,17 @@
                     </a>
                     <!-- Language Toggle Button -->
                     <button id="langToggle" type="button" class="px-3 py-1.5 text-xs font-mono text-slate-300 hover:text-white bg-cosmic-900 border border-slate-800 hover:border-slate-700 rounded-lg transition-colors" aria-label="Toggle language">
-                        ES
+                        EN
                     </button>
                 </nav>
 
                 <!-- Mobile Controls -->
                 <div class="flex md:hidden items-center gap-2">
                     <button id="langToggleMobile" type="button" class="px-2.5 py-1.5 text-xs font-mono text-slate-300 bg-cosmic-900 border border-slate-800 rounded-lg" aria-label="Toggle language">
-                        ES
+                        EN
                     </button>
                     <button id="mobileMenuBtn" type="button" class="p-2 text-slate-400 hover:text-slate-100 rounded-lg border border-slate-800 bg-cosmic-900" aria-label="Toggle navigation menu" aria-expanded="false">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16"/>
                         </svg>
                     </button>
@@ -138,7 +121,7 @@
 
         <!-- Mobile Dropdown Menu -->
         <div id="mobileMenu" class="hidden md:hidden border-t border-slate-800/70 bg-cosmic-950/95 backdrop-blur-md px-4 pt-3 pb-5 space-y-2">
-            <a href="index.html" class="block py-2 px-2 text-sm text-slate-300 hover:text-white rounded-lg hover:bg-cosmic-900" data-i18n="nav_home">Home</a>
+            <a href="index.html" class="block py-2 px-2 text-sm text-slate-300 hover:text-white rounded-lg hover:bg-cosmic-900" data-i18n="nav_home">Inicio</a>
             <a href="https://github.com/yakanaspace" target="_blank" rel="noopener noreferrer" class="block py-2 px-2 text-sm text-slate-300 hover:text-white rounded-lg hover:bg-cosmic-900">GitHub</a>
             <a href="https://www.instagram.com/yakana.space" target="_blank" rel="noopener noreferrer" class="block py-2 px-2 text-sm text-slate-300 hover:text-white rounded-lg hover:bg-cosmic-900">Instagram</a>
         </div>
@@ -286,12 +269,14 @@
         </div>
     </footer>
 
-    <!-- Application Logic: Data Model, Bilingual Translation, Filtering & Constellation Timeline Renderer -->
+    <!-- Application Logic: Data Model, Persistent Bilingual Translation, Filtering & Constellation Timeline Renderer -->
+    <script src="shared.js"></script>
     <script>
-        // Static UI translations (Default: EN)
+        // Static UI translations
         const uiStrings = {
             en: {
                 page_title: 'Yakana Space — Open Source Roadmap',
+                meta_description: 'Explore the open-source roadmap of Yakana Space: decentralizing, indexing, and peer-validating scientific outreach.',
                 nav_home: 'Home',
                 hero_eyebrow: 'OPEN SOURCE ROADMAP · GPL-3.0 · RA 14h 39m / DEC −60° 50′',
                 hero_title: 'Yakana Space Roadmap',
@@ -314,6 +299,7 @@
             },
             es: {
                 page_title: 'Yakana Space — Hoja de Ruta Open Source',
+                meta_description: 'Explora la hoja de ruta open source de Yakana Space: descentralizar, indexar y validar por pares la divulgación científica.',
                 nav_home: 'Inicio',
                 hero_eyebrow: 'HOJA DE RUTA OPEN SOURCE · GPL-3.0 · RA 14h 39m / DEC −60° 50′',
                 hero_title: 'Hoja de Ruta de Yakana Space',
@@ -336,94 +322,63 @@
             }
         };
 
-        // Structured Roadmap Data (Bilingual EN / ES)
+        // Structured Roadmap Data (Synchronized 5 Phases with ROADMAP.md & index.html)
         const roadmapPhases = [
-            {
-                id: 'phase-0',
-                code: 'PHASE 00',
-                coord: 'EPOCH J2000 · MAYU',
-                status: 'completed',
-                title: {
-                    en: 'Genesis & Foundation',
-                    es: 'Génesis y Fundamentos'
-                },
-                summary: {
-                    en: 'Establishing the scientific identity, open-source governance, and static web presence.',
-                    es: 'Establecimiento de la identidad científica, la gobernanza open source y la presencia web estática.'
-                },
-                tags: ['Branding', 'GPL-3.0', 'Cloudflare Pages'],
-                milestones: [
-                    {
-                        status: 'completed',
-                        text: {
-                            en: 'Brand identity inspired by the Andean Yakana dark constellation & scientific visual language',
-                            es: 'Identidad de marca inspirada en la constelación oscura andina Yakana y lenguaje visual científico'
-                        }
-                    },
-                    {
-                        status: 'completed',
-                        text: {
-                            en: 'Minimalist bilingual (EN/ES) static landing page & GitHub repository under GNU GPL-3.0',
-                            es: 'Landing page estática bilingüe (EN/ES) minimalista y repositorio en GitHub bajo licencia GNU GPL-3.0'
-                        }
-                    },
-                    {
-                        status: 'completed',
-                        text: {
-                            en: 'Cloudflare Pages CI/CD deployment & privacy-first Web Analytics integration',
-                            es: 'Despliegue continuo en Cloudflare Pages e integración de analítica web respetuosa con la privacidad'
-                        }
-                    },
-                    {
-                        status: 'completed',
-                        text: {
-                            en: 'Initial open-source community channels on GitHub & Instagram',
-                            es: 'Canales iniciales de comunidad open source en GitHub e Instagram'
-                        }
-                    }
-                ]
-            },
             {
                 id: 'phase-1',
                 code: 'PHASE 01',
-                coord: 'α CEN · 4.37 LY',
-                status: 'in_progress',
+                coord: 'EPOCH J2000 · MAYU',
+                status: 'completed',
                 title: {
-                    en: 'Core Directory & Community Ownership',
-                    es: 'Directorio Central y Propiedad Comunitaria'
+                    en: 'Foundation & Public Presence',
+                    es: 'Fundación y Presencia Pública'
                 },
                 summary: {
-                    en: 'Building the open data foundation for communicators, projects, and community-driven discovery.',
-                    es: 'Construcción de la base de datos abierta para divulgadores, proyectos y descubrimiento comunitario.'
+                    en: 'Establishing the project identity, open-source governance, and static web infrastructure.',
+                    es: 'Establecimiento de la identidad del proyecto, gobernanza open source e infraestructura web estática.'
                 },
-                tags: ['Open Schema', 'Profiles', 'Ownership'],
+                tags: ['Branding', 'GPL-3.0', 'Cloudflare Workers'],
                 milestones: [
                     {
-                        status: 'in_progress',
+                        status: 'completed',
                         text: {
-                            en: 'Open data schema for individual communicators, independent projects, and research institutions',
-                            es: 'Esquema de datos abierto para divulgadores individuales, proyectos independientes e instituciones de investigación'
+                            en: 'Define project vision, philosophy, and Andean Yakana astronomical identity',
+                            es: 'Identidad astronómica inspirada en la constelación oscura andina Yakana y lenguaje visual científico'
                         }
                     },
                     {
-                        status: 'in_progress',
+                        status: 'completed',
                         text: {
-                            en: 'Unified social channel linking & rich project profile pages',
-                            es: 'Vinculación unificada de redes sociales y páginas enriquecidas de perfil de proyecto'
+                            en: 'Publish minimalist dark-mode landing page (index.html) with persistent bilingual (EN/ES) support',
+                            es: 'Landing page estática bilingüe (EN/ES) con preferencia de idioma persistente'
                         }
                     },
                     {
-                        status: 'planned',
+                        status: 'completed',
                         text: {
-                            en: 'Community-driven submission flow allowing users to propose science outreach projects',
-                            es: 'Flujo comunitario que permite a cualquier usuario proponer proyectos de divulgación científica'
+                            en: 'Add interactive roadmap page (roadmap.html) and custom astronomical error page (404.html)',
+                            es: 'Página interactiva de hoja de ruta (roadmap.html) y página de error astronómica (404.html)'
                         }
                     },
                     {
-                        status: 'planned',
+                        status: 'completed',
                         text: {
-                            en: 'Creator ownership claiming system so project owners can manage and expand their profiles',
-                            es: 'Sistema de reclamo de propiedad (ownership) para que los creadores gestionen y amplíen sus perfiles'
+                            en: 'Configure static deployment on Cloudflare with custom 404 routing (wrangler.jsonc, .assetsignore) and precompiled CSS',
+                            es: 'Despliegue estático en Cloudflare con rutas 404 (wrangler.jsonc, .assetsignore) y CSS precompilado'
+                        }
+                    },
+                    {
+                        status: 'completed',
+                        text: {
+                            en: 'Integrate privacy-friendly traffic metrics via Cloudflare Web Analytics',
+                            es: 'Integración de analítica web respetuosa con la privacidad mediante Cloudflare Web Analytics'
+                        }
+                    },
+                    {
+                        status: 'completed',
+                        text: {
+                            en: 'Establish repository documentation (README.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md) under GNU GPL-3.0',
+                            es: 'Documentación base y guías de comunidad (README.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md) bajo GNU GPL-3.0'
                         }
                     }
                 ]
@@ -431,44 +386,51 @@
             {
                 id: 'phase-2',
                 code: 'PHASE 02',
-                coord: 'β CEN · HADAR',
-                status: 'planned',
+                coord: 'α CEN · 4.37 LY',
+                status: 'in_progress',
                 title: {
-                    en: 'Interactive Map & Live Events Calendar',
-                    es: 'Mapa Interactivo y Calendario de Eventos'
+                    en: 'Core Platform & Outreach Directory',
+                    es: 'Plataforma Central y Directorio'
                 },
                 summary: {
-                    en: 'Connecting local communities with geographic science discovery, live activities, and open APIs.',
-                    es: 'Conexión de comunidades locales mediante exploración geográfica, actividades en vivo y APIs abiertas.'
+                    en: 'Transitioning from a static presence to an interactive, community-driven hub for communicators and events.',
+                    es: 'Transición hacia una plataforma interactiva con mapa regional, calendario de eventos y perfiles comunitarios.'
                 },
-                tags: ['GeoJSON Map', 'Events', 'Public API'],
+                tags: ['Open Schema', 'GeoJSON Map', 'Events'],
                 milestones: [
                     {
-                        status: 'planned',
+                        status: 'in_progress',
                         text: {
-                            en: 'Interactive regional map to explore science communication by geographic zone',
-                            es: 'Mapa regional interactivo para explorar la divulgación científica por zona geográfica'
+                            en: 'Design open database schema and core API architecture for communicators and institutions',
+                            es: 'Diseño del esquema de datos abierto y arquitectura API para divulgadores e instituciones'
                         }
                     },
                     {
                         status: 'planned',
                         text: {
-                            en: 'Scientific discipline taxonomy and multi-criteria filtering',
-                            es: 'Taxonomía de disciplinas científicas y filtrado multicriterio'
+                            en: 'Build the Interactive Map of science communicators, observatories, museums, and outreach collectives',
+                            es: 'Mapa regional interactivo de divulgadores, observatorios, museos y colectivos científicos'
                         }
                     },
                     {
                         status: 'planned',
                         text: {
-                            en: 'Live events calendar for local talks, workshops, exhibitions, and outreach activities',
-                            es: 'Calendario de eventos en vivo para charlas, talleres, exhibiciones y actividades de divulgación locales'
+                            en: 'Launch the Community Event Calendar for talks, star parties, workshops, and science festivals',
+                            es: 'Calendario comunitario de eventos para charlas, observaciones, talleres y festivales de ciencia'
                         }
                     },
                     {
                         status: 'planned',
                         text: {
-                            en: 'Public read-only API for open science data reuse',
-                            es: 'API pública de solo lectura para la reutilización de datos de ciencia abierta'
+                            en: 'Implement contributor profiles and creator ownership claiming for independent projects and institutions',
+                            es: 'Perfiles de divulgadores y sistema de reclamo de propiedad (ownership) para creadores'
+                        }
+                    },
+                    {
+                        status: 'planned',
+                        text: {
+                            en: 'Enable open project & event submission workflows with basic moderation',
+                            es: 'Flujos abiertos de envío de proyectos y eventos con moderación comunitaria'
                         }
                     }
                 ]
@@ -476,37 +438,44 @@
             {
                 id: 'phase-3',
                 code: 'PHASE 03',
-                coord: 'DEC −60° 50′ · AI',
+                coord: 'β CEN · HADAR',
                 status: 'planned',
                 title: {
-                    en: 'AI Search & Indexing Engine',
-                    es: 'Motor de Búsqueda e Indexación con IA'
+                    en: 'Peer-Validation System',
+                    es: 'Sistema de Validación por Pares'
                 },
                 summary: {
-                    en: 'Combining human curation with automated semantic discovery to surface outreach across the web.',
-                    es: 'Combinación de curaduría humana con descubrimiento semántico automatizado para visibilizar ciencia en toda la web.'
+                    en: 'Ensuring scientific rigor and transparency in public science communication through open peer review.',
+                    es: 'Garantizando rigor científico y transparencia mediante revisión abierta por pares y trazabilidad de fuentes.'
                 },
-                tags: ['AI Indexing', 'Semantic Search', 'NLP'],
+                tags: ['Peer Review', 'Scripts', 'Citations'],
                 milestones: [
                     {
                         status: 'planned',
                         text: {
-                            en: 'Automated AI-powered crawler and indexing pipeline for science outreach across the web',
-                            es: 'Pipeline automatizado de rastreo e indexación impulsado por IA para divulgación científica en la web'
+                            en: 'Build the Scientific Script & Material Submission portal',
+                            es: 'Portal de publicación de guiones científicos y materiales educativos'
                         }
                     },
                     {
                         status: 'planned',
                         text: {
-                            en: 'Semantic search combining human curation with AI discovery',
-                            es: 'Búsqueda semántica que combina la curaduría humana con el descubrimiento asistido por IA'
+                            en: 'Implement a structured Peer-Validation Workflow for reviewing scripts, references, and claims',
+                            es: 'Flujo estructurado de validación por pares para revisar guiones, referencias y rigor conceptual'
                         }
                     },
                     {
                         status: 'planned',
                         text: {
-                            en: 'Automated categorization by scientific field, language, and target audience',
-                            es: 'Categorización automática por área científica, idioma y público objetivo'
+                            en: 'Create transparent revision histories, source-citation tracking, and verifiable review badges',
+                            es: 'Historial público de revisiones, seguimiento de citas y sellos verificables de validación'
+                        }
+                    },
+                    {
+                        status: 'planned',
+                        text: {
+                            en: 'Introduce verified reviewer roles and domain-specific review tags (Astronomy, Biology, Physics, Earth Sciences)',
+                            es: 'Roles de revisores verificados y etiquetas por disciplina (Astronomía, Biología, Física, Ciencias de la Tierra)'
                         }
                     }
                 ]
@@ -514,44 +483,89 @@
             {
                 id: 'phase-4',
                 code: 'PHASE 04',
-                coord: 'UÑA Yakana · COMMONS',
-                status: 'vision',
+                coord: 'DEC −60° 50′ · AI',
+                status: 'planned',
                 title: {
-                    en: 'Peer-Validated Content Commons',
-                    es: 'Comunidad de Contenido Validado por Pares'
+                    en: 'AI-Powered Indexing & Discovery',
+                    es: 'Indexación y Búsqueda con IA'
                 },
                 summary: {
-                    en: 'Raising public scientific literacy through open script review, peer validation, and transparent badges.',
-                    es: 'Elevando la alfabetización científica pública mediante revisión abierta de guiones, validación por pares y sellos transparentes.'
+                    en: 'Making verified scientific outreach effortless to search, cross-reference, and translate across languages.',
+                    es: 'Facilitando el descubrimiento semántico, la clasificación temática y la traducción multilingüe en ciencia abierta.'
                 },
-                tags: ['Peer Review', 'Scripts', 'Scientific Rigor'],
+                tags: ['AI Indexing', 'Semantic Search', 'Multilingual'],
+                milestones: [
+                    {
+                        status: 'planned',
+                        text: {
+                            en: 'Deploy AI-Powered Semantic Search across validated scripts, events, and projects',
+                            es: 'Motor de búsqueda semántica con IA sobre guiones validados, eventos y proyectos'
+                        }
+                    },
+                    {
+                        status: 'planned',
+                        text: {
+                            en: 'Add automated topic clustering, keyword extraction, and cross-disciplinary recommendations',
+                            es: 'Agrupamiento automático de temas, extracción de palabras clave y recomendaciones interdisciplinarias'
+                        }
+                    },
+                    {
+                        status: 'planned',
+                        text: {
+                            en: 'Integrate AI-assisted multilingual indexing to bridge Spanish, English, and regional outreach communities',
+                            es: 'Indexación multilingüe asistida por IA para conectar comunidades en español, inglés y lenguas regionales'
+                        }
+                    },
+                    {
+                        status: 'planned',
+                        text: {
+                            en: 'Build citation and source-checking assistants to support peer reviewers',
+                            es: 'Asistentes de verificación de citas y fuentes primarias para apoyar a revisores por pares'
+                        }
+                    }
+                ]
+            },
+            {
+                id: 'phase-5',
+                code: 'PHASE 05',
+                coord: 'UÑA YAKANA · SCALE',
+                status: 'vision',
+                title: {
+                    en: 'Decentralization & Ecosystem Scale',
+                    es: 'Descentralización y Escala del Ecosistema'
+                },
+                summary: {
+                    en: 'Expanding long-term resilience, interoperability, institutional partnerships, and community governance.',
+                    es: 'Expandiendo resiliencia, interoperabilidad con APIs abiertas, alianzas institucionales y gobernanza comunitaria.'
+                },
+                tags: ['Public API', 'Federation', 'Governance'],
                 milestones: [
                     {
                         status: 'vision',
                         text: {
-                            en: 'Collaborative workspace for communicators to publish outreach scripts and educational texts',
-                            es: 'Espacio colaborativo para que divulgadores publiquen guiones y textos educativos'
+                            en: 'Release a documented Public API and open datasets for researchers and educators',
+                            es: 'Publicación de API abierta documentada y conjuntos de datos abiertos para investigadores y docentes'
                         }
                     },
                     {
                         status: 'vision',
                         text: {
-                            en: 'Expert and peer validation pool for scientific accuracy review',
-                            es: 'Pool de especialistas y pares para la revisión de rigurosidad científica'
+                            en: 'Explore federated/decentralized node architecture for institutional and regional mirrors',
+                            es: 'Arquitectura de nodos federados/descentralizados para réplicas institucionales y regionales'
                         }
                     },
                     {
                         status: 'vision',
                         text: {
-                            en: 'Community commenting, annotations, and public topic request system',
-                            es: 'Sistema comunitario de comentarios, anotaciones y solicitud pública de temas'
+                            en: 'Establish formal partnerships with universities, science museums, and open-science networks',
+                            es: 'Alianzas formales con universidades, museos de ciencia y redes de ciencia abierta'
                         }
                     },
                     {
                         status: 'vision',
                         text: {
-                            en: 'Transparent validation badges to elevate public scientific literacy',
-                            es: 'Sellos transparentes de validación para elevar la alfabetización científica pública'
+                            en: 'Transition to a transparent, community-led governance model',
+                            es: 'Transición hacia un modelo transparente de gobernanza liderado por la comunidad'
                         }
                     }
                 ]
@@ -565,33 +579,33 @@
                 nodeClass: 'bg-emerald-400 shadow-[0_0_16px_rgba(52,211,153,0.75)]',
                 dotClass: 'bg-emerald-400',
                 barClass: 'bg-emerald-400',
-                iconSvg: `<svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>`
+                iconSvg: `<svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>`
             },
             in_progress: {
                 badgeClass: 'bg-cyan-500/10 text-cyan-300 border-cyan-500/30',
                 nodeClass: 'bg-cyan-400 shadow-[0_0_18px_rgba(34,211,238,0.85)] ring-4 ring-cyan-400/20',
                 dotClass: 'bg-cyan-400 animate-pulse',
                 barClass: 'bg-cyan-400',
-                iconSvg: `<svg class="w-3.5 h-3.5 text-cyan-400 animate-spin" style="animation-duration: 6s;" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v3m0 12v3m9-9h-3M6 12H3m15.364 6.364l-2.121-2.121M8.757 8.757L6.636 6.636m12.728 0l-2.121 2.121M8.757 15.243l-2.121 2.121"/></svg>`
+                iconSvg: `<svg class="w-3.5 h-3.5 text-cyan-400 animate-spin" style="animation-duration: 6s;" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v3m0 12v3m9-9h-3M6 12H3m15.364 6.364l-2.121-2.121M8.757 8.757L6.636 6.636m12.728 0l-2.121 2.121M8.757 15.243l-2.121 2.121"/></svg>`
             },
             planned: {
                 badgeClass: 'bg-indigo-500/10 text-indigo-300 border-indigo-500/30',
                 nodeClass: 'bg-indigo-400 shadow-[0_0_14px_rgba(129,140,248,0.65)]',
                 dotClass: 'bg-indigo-400',
                 barClass: 'bg-indigo-400',
-                iconSvg: `<svg class="w-3.5 h-3.5 text-indigo-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/></svg>`
+                iconSvg: `<svg class="w-3.5 h-3.5 text-indigo-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7"/></svg>`
             },
             vision: {
                 badgeClass: 'bg-amber-500/10 text-amber-300 border-amber-500/30',
                 nodeClass: 'bg-amber-400 shadow-[0_0_16px_rgba(251,191,36,0.7)]',
                 dotClass: 'bg-amber-400',
                 barClass: 'bg-amber-400',
-                iconSvg: `<svg class="w-3.5 h-3.5 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2L12 3z"/></svg>`
+                iconSvg: `<svg class="w-3.5 h-3.5 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2L12 3z"/></svg>`
             }
         };
 
         // Application State
-        let currentLang = 'en';
+        let currentLang = 'es';
         let activeFilter = 'all';
         const expandedPhases = new Set(roadmapPhases.map(p => p.id));
 
@@ -645,6 +659,7 @@
                 return `
                     <button type="button"
                         data-filter="${f.key}"
+                        aria-pressed="${isActive}"
                         class="px-3.5 py-1.5 text-xs font-mono rounded-lg border transition-all ${activeClasses}">
                         ${f.label}
                     </button>
@@ -715,7 +730,7 @@
                                     </span>
                                 </div>
                                 <span class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-0.5 text-[11px] font-mono rounded-full border shrink-0 ${mCfg.badgeClass}">
-                                    <span class="w-1.5 h-1.5 rounded-full ${mCfg.dotClass}"></span>
+                                    <span class="w-1.5 h-1.5 rounded-full ${mCfg.dotClass}" aria-hidden="true"></span>
                                     ${getStatusLabel(m.status)}
                                 </span>
                             </li>
@@ -733,7 +748,7 @@
                                 <button type="button"
                                     data-phase-toggle="${phase.id}"
                                     aria-expanded="${isExpanded}"
-                                    class="w-full text-left p-5 sm:p-6 focus:outline-none">
+                                    class="w-full text-left p-5 sm:p-6 rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400/75">
                                     <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3 mb-3">
                                         <div class="flex flex-wrap items-center gap-2.5">
                                             <span class="text-xs font-mono font-medium text-starlight-300 tracking-wider">${phase.code}</span>
@@ -743,10 +758,10 @@
 
                                         <div class="flex items-center gap-2.5">
                                             <span class="inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-mono rounded-full border ${cfg.badgeClass}">
-                                                <span class="w-1.5 h-1.5 rounded-full ${cfg.dotClass}"></span>
+                                                <span class="w-1.5 h-1.5 rounded-full ${cfg.dotClass}" aria-hidden="true"></span>
                                                 ${getStatusLabel(phase.status)}
                                             </span>
-                                            <span class="p-1 rounded-lg text-slate-400 group-hover:text-slate-200 bg-cosmic-950/60 border border-slate-800 transition-transform duration-200 ${isExpanded ? 'rotate-180' : ''}">
+                                            <span class="p-1 rounded-lg text-slate-400 group-hover:text-slate-200 bg-cosmic-950/60 border border-slate-800 transition-transform duration-200 ${isExpanded ? 'rotate-180' : ''}" aria-hidden="true">
                                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                                     <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
                                                 </svg>
@@ -812,36 +827,7 @@
             btn.textContent = allExpanded ? dict.collapse_all : dict.expand_all;
         }
 
-        // Apply Selected Language Across Static UI & Dynamic Roadmap
-        function applyLanguage(lang) {
-            currentLang = lang;
-            document.documentElement.lang = lang;
-            const dict = uiStrings[lang];
-            document.title = dict.page_title;
-
-            document.querySelectorAll('[data-i18n]').forEach(el => {
-                const key = el.getAttribute('data-i18n');
-                if (dict[key]) {
-                    el.textContent = dict[key];
-                }
-            });
-
-            const toggleLabel = lang === 'en' ? 'ES' : 'EN';
-            document.getElementById('langToggle').textContent = toggleLabel;
-            document.getElementById('langToggleMobile').textContent = toggleLabel;
-
-            renderFilterBar();
-            renderTimeline();
-            updateToggleAllButton();
-        }
-
         // Event Listeners
-        function toggleLanguage() {
-            applyLanguage(currentLang === 'en' ? 'es' : 'en');
-        }
-        document.getElementById('langToggle').addEventListener('click', toggleLanguage);
-        document.getElementById('langToggleMobile').addEventListener('click', toggleLanguage);
-
         document.getElementById('toggleAllBtn').addEventListener('click', () => {
             const allExpanded = roadmapPhases.every(p => expandedPhases.has(p.id));
             if (allExpanded) {
@@ -853,17 +839,19 @@
             updateToggleAllButton();
         });
 
-        // Mobile Menu Toggle
-        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-        const mobileMenu = document.getElementById('mobileMenu');
-        mobileMenuBtn.addEventListener('click', () => {
-            const isHidden = mobileMenu.classList.toggle('hidden');
-            mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
-        });
-
         // Initialize Page
         updateMetrics();
-        applyLanguage('en');
+        window.YakanaUI.createI18nController({
+            translations: uiStrings,
+            defaultLang: 'es',
+            onAfterApply: (lang) => {
+                currentLang = lang;
+                renderFilterBar();
+                renderTimeline();
+                updateToggleAllButton();
+            }
+        });
+        window.YakanaUI.initMobileMenu();
     </script>
 
     <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a94a86b435354fa0a56f098cf63277b2"}'></script><!-- End Cloudflare Web Analytics -->
