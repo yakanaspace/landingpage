@@ -1,0 +1,11 @@
+.assetsignore
+.git/
+.gitignore
+wrangler.jsonc
+README.md
+ROADMAP.md
+CONTRIBUTING.md
+CODE_OF_CONDUCT.md
+LICENSE
+tailwind.config.js
+src/

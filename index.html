@@ -5,47 +5,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Yakana Space — Ciencia Abierta y Accesible</title>
     <meta name="description" content="Yakana Space es una plataforma open source (GNU GPL-3.0) y descentralizada que conecta divulgadores científicos, instituciones y comunidad.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="canonical" href="https://yakana.space/">
+
+    <!-- Open Graph / Twitter Card -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Yakana Space">
+    <meta property="og:title" content="Yakana Space — Ciencia Abierta y Accesible">
+    <meta property="og:description" content="Yakana Space es una plataforma open source (GNU GPL-3.0) y descentralizada que conecta divulgadores científicos, instituciones y comunidad.">
+    <meta property="og:url" content="https://yakana.space/">
+    <meta property="og:image" content="https://yakana.space/og-image.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="Yakana Space — Open Scientific Outreach under GNU GPL-3.0">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Yakana Space — Ciencia Abierta y Accesible">
+    <meta name="twitter:description" content="Yakana Space es una plataforma open source (GNU GPL-3.0) y descentralizada que conecta divulgadores científicos, instituciones y comunidad.">
+    <meta name="twitter:image" content="https://yakana.space/og-image.jpg">
 
     <!-- Google Fonts: Space Grotesk (Display), Inter (Body), JetBrains Mono (Telemetry & Coordinates) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- Tailwind Custom Design Tokens (Unified with roadmap.html & 404.html) -->
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        display: ['Space Grotesk', 'system-ui', 'sans-serif'],
-                        sans: ['Inter', 'system-ui', 'sans-serif'],
-                        mono: ['JetBrains Mono', 'monospace'],
-                    },
-                    colors: {
-                        cosmic: {
-                            950: '#07090f',
-                            900: '#0b101b',
-                            850: '#101726',
-                            800: '#162033',
-                            700: '#24324d',
-                        },
-                        starlight: {
-                            300: '#f3d58d',
-                            400: '#d4a853',
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        html {
-            scrollbar-gutter: stable;
-        }
-    </style>
+    <!-- Precompiled Tailwind CSS -->
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body class="bg-cosmic-950 text-slate-100 font-sans antialiased selection:bg-cyan-500/30 selection:text-cyan-100 overflow-x-hidden min-h-screen min-h-[100dvh] flex flex-col">
 
@@ -73,7 +56,7 @@
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16">
                 <!-- Brand Logo: Minimalist Yakana Dark Constellation Silhouette -->
-                <a href="#" class="flex items-center gap-2.5 group focus:outline-none">
+                <a href="#" class="flex items-center gap-2.5 group rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400/75">
                     <div class="w-8 h-8 rounded-lg bg-cosmic-900 border border-slate-800 flex items-center justify-center group-hover:border-starlight-400/60 transition-colors">
                         <svg class="w-4 h-4 text-starlight-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
                             <path d="M5 17L8 12L14 11L16.5 5.5L19 6.5" stroke-linecap="round" stroke-linejoin="round" class="text-indigo-400"/>
@@ -107,7 +90,7 @@
                         EN
                     </button>
                     <button id="mobileMenuBtn" type="button" class="p-2 text-slate-400 hover:text-slate-100 rounded-lg border border-slate-800 bg-cosmic-900" aria-label="Abrir menú" aria-expanded="false">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16"/>
                         </svg>
                     </button>
@@ -117,10 +100,10 @@
 
         <!-- Mobile Dropdown Menu -->
         <div id="mobileMenu" class="hidden md:hidden border-t border-slate-800/70 bg-cosmic-950/95 backdrop-blur-md px-4 pt-3 pb-5 space-y-2">
-            <a href="#ecosistema" onclick="closeMobileMenu()" class="block py-2 px-2 text-sm text-slate-300 hover:text-white rounded-lg hover:bg-cosmic-900" data-i18n="nav_ecosystem">Ecosistema</a>
-            <a href="#origen" onclick="closeMobileMenu()" class="block py-2 px-2 text-sm text-slate-300 hover:text-white rounded-lg hover:bg-cosmic-900" data-i18n="nav_origin">La Yakana</a>
-            <a href="#validacion" onclick="closeMobileMenu()" class="block py-2 px-2 text-sm text-slate-300 hover:text-white rounded-lg hover:bg-cosmic-900" data-i18n="nav_validation">Validación</a>
-            <a href="#roadmap" onclick="closeMobileMenu()" class="block py-2 px-2 text-sm text-slate-300 hover:text-white rounded-lg hover:bg-cosmic-900" data-i18n="nav_roadmap">Roadmap</a>
+            <a href="#ecosistema" class="block py-2 px-2 text-sm text-slate-300 hover:text-white rounded-lg hover:bg-cosmic-900" data-i18n="nav_ecosystem">Ecosistema</a>
+            <a href="#origen" class="block py-2 px-2 text-sm text-slate-300 hover:text-white rounded-lg hover:bg-cosmic-900" data-i18n="nav_origin">La Yakana</a>
+            <a href="#validacion" class="block py-2 px-2 text-sm text-slate-300 hover:text-white rounded-lg hover:bg-cosmic-900" data-i18n="nav_validation">Validación</a>
+            <a href="#roadmap" class="block py-2 px-2 text-sm text-slate-300 hover:text-white rounded-lg hover:bg-cosmic-900" data-i18n="nav_roadmap">Roadmap</a>
         </div>
     </header>
 
@@ -546,8 +529,8 @@
                             <div>
                                 <div class="flex items-center justify-between mb-4">
                                     <span class="w-3.5 h-3.5 rounded-full bg-emerald-400 shadow-[0_0_14px_rgba(52,211,153,0.8)] ring-4 ring-emerald-400/15" aria-hidden="true"></span>
-                                    <span class="px-2 py-0.5 text-[10px] font-mono rounded-full bg-emerald-500/10 text-emerald-300 border border-emerald-500/30" data-i18n="rm_status_active">
-                                        Activo
+                                    <span class="px-2 py-0.5 text-[10px] font-mono rounded-full bg-emerald-500/10 text-emerald-300 border border-emerald-500/30" data-i18n="rm_status_completed">
+                                        Completado
                                     </span>
                                 </div>
                                 <span class="block text-[11px] font-mono text-starlight-300 mb-1">PHASE 01</span>
@@ -561,20 +544,20 @@
                         </div>
 
                         <!-- Phase 2 -->
-                        <div class="relative p-5 rounded-2xl bg-cosmic-900/70 backdrop-blur-md border border-slate-800/80 hover:border-cyan-500/40 transition-all flex flex-col justify-between shadow-lg">
+                        <div class="relative p-5 rounded-2xl bg-cosmic-900/70 backdrop-blur-md border border-cyan-500/35 hover:border-cyan-400/60 transition-all flex flex-col justify-between shadow-lg">
                             <div>
                                 <div class="flex items-center justify-between mb-4">
-                                    <span class="w-3 h-3 rounded-full bg-cyan-400 shadow-[0_0_12px_rgba(34,211,238,0.65)]" aria-hidden="true"></span>
-                                    <span class="px-2 py-0.5 text-[10px] font-mono rounded-full bg-indigo-500/10 text-indigo-300 border border-indigo-500/30" data-i18n="rm_status_planned">
-                                        Planificado
+                                    <span class="w-3.5 h-3.5 rounded-full bg-cyan-400 shadow-[0_0_14px_rgba(34,211,238,0.8)] ring-4 ring-cyan-400/15" aria-hidden="true"></span>
+                                    <span class="px-2 py-0.5 text-[10px] font-mono rounded-full bg-cyan-500/10 text-cyan-300 border border-cyan-500/30" data-i18n="rm_status_in_progress">
+                                        En Progreso
                                     </span>
                                 </div>
-                                <span class="block text-[11px] font-mono text-slate-400 mb-1">PHASE 02</span>
+                                <span class="block text-[11px] font-mono text-cyan-300 mb-1">PHASE 02</span>
                                 <h3 class="font-display text-base font-semibold text-white mb-2 leading-snug" data-i18n="rm_p2_title">
                                     Plataforma y Directorio
                                 </h3>
                                 <p class="text-xs text-slate-400 leading-relaxed" data-i18n="rm_p2_desc">
-                                    Mapa interactivo regional, calendario comunitario de eventos y perfiles de divulgadores.
+                                    Esquema abierto, mapa interactivo regional, calendario comunitario y perfiles de divulgadores.
                                 </p>
                             </div>
                         </div>
@@ -622,8 +605,8 @@
                             <div>
                                 <div class="flex items-center justify-between mb-4">
                                     <span class="w-3 h-3 rounded-full bg-amber-400 shadow-[0_0_12px_rgba(251,191,36,0.6)]" aria-hidden="true"></span>
-                                    <span class="px-2 py-0.5 text-[10px] font-mono rounded-full bg-amber-500/10 text-amber-300 border border-amber-500/30" data-i18n="rm_status_planned">
-                                        Planificado
+                                    <span class="px-2 py-0.5 text-[10px] font-mono rounded-full bg-amber-500/10 text-amber-300 border border-amber-500/30" data-i18n="rm_status_vision">
+                                        Visión
                                     </span>
                                 </div>
                                 <span class="block text-[11px] font-mono text-slate-400 mb-1">PHASE 05</span>
@@ -702,11 +685,13 @@
         </div>
     </footer>
 
-    <!-- Application Logic: Bilingual Switcher (ES Default / EN) & Mobile Menu -->
+    <!-- Application Logic: Persistent Bilingual Switcher & Mobile Menu -->
+    <script src="shared.js"></script>
     <script>
         const translations = {
             es: {
                 page_title: 'Yakana Space — Ciencia Abierta y Accesible',
+                meta_description: 'Yakana Space es una plataforma open source (GNU GPL-3.0) y descentralizada que conecta divulgadores científicos, instituciones y comunidad.',
                 nav_ecosystem: 'Ecosistema',
                 nav_origin: 'La Yakana',
                 nav_validation: 'Validación',
@@ -754,12 +739,14 @@
                 rm_desc: 'Desde la infraestructura estática inicial hasta una red descentralizada de ciencia abierta validada por pares.',
                 rm_cta_top: 'Ver roadmap completo',
                 rm_cta_full: 'Ver roadmap completo →',
-                rm_status_active: 'Activo',
+                rm_status_completed: 'Completado',
+                rm_status_in_progress: 'En Progreso',
                 rm_status_planned: 'Planificado',
+                rm_status_vision: 'Visión',
                 rm_p1_title: 'Fundación y Presencia Pública',
                 rm_p1_desc: 'Identidad Yakana, sitio estático bilingüe, despliegue en Cloudflare y licencia GPL-3.0.',
                 rm_p2_title: 'Plataforma y Directorio',
-                rm_p2_desc: 'Mapa interactivo regional, calendario comunitario de eventos y perfiles de divulgadores.',
+                rm_p2_desc: 'Esquema abierto, mapa interactivo regional, calendario comunitario y perfiles de divulgadores.',
                 rm_p3_title: 'Sistema de Validación',
                 rm_p3_desc: 'Portal de guiones, revisión por pares de dominio, trazabilidad de fuentes e historial abierto.',
                 rm_p4_title: 'Indexación y Búsqueda IA',
@@ -775,6 +762,7 @@
             },
             en: {
                 page_title: 'Yakana Space — Open & Accessible Science',
+                meta_description: 'Yakana Space is an open-source (GNU GPL-3.0), decentralized platform connecting science communicators, research institutions, and the public.',
                 nav_ecosystem: 'Ecosystem',
                 nav_origin: 'The Yakana',
                 nav_validation: 'Validation',
@@ -822,12 +810,14 @@
                 rm_desc: 'From our initial static foundation to a decentralized network for peer-validated open science.',
                 rm_cta_top: 'View full roadmap',
                 rm_cta_full: 'View full roadmap →',
-                rm_status_active: 'Active',
+                rm_status_completed: 'Completed',
+                rm_status_in_progress: 'In Progress',
                 rm_status_planned: 'Planned',
+                rm_status_vision: 'Vision',
                 rm_p1_title: 'Foundation & Public Presence',
                 rm_p1_desc: 'Yakana identity, bilingual static site, Cloudflare deployment, and GPL-3.0 governance.',
                 rm_p2_title: 'Core Platform & Directory',
-                rm_p2_desc: 'Interactive regional map, community event calendar, and communicator profiles.',
+                rm_p2_desc: 'Open schema, interactive regional map, community event calendar, and communicator profiles.',
                 rm_p3_title: 'Peer-Validation System',
                 rm_p3_desc: 'Script portal, domain peer review, source-citation tracking, and open revision history.',
                 rm_p4_title: 'AI Indexing & Discovery',
@@ -843,54 +833,11 @@
             }
         };
 
-        let currentLang = 'es';
-
-        /**
-         * Applies selected language strings across the DOM.
-         * @param {'es' | 'en'} lang
-         */
-        function applyLanguage(lang) {
-            try {
-                currentLang = lang;
-                document.documentElement.lang = lang;
-                const dict = translations[lang];
-                document.title = dict.page_title;
-
-                document.querySelectorAll('[data-i18n]').forEach(el => {
-                    const key = el.getAttribute('data-i18n');
-                    if (dict[key]) {
-                        el.textContent = dict[key];
-                    }
-                });
-
-                const toggleLabel = lang === 'es' ? 'EN' : 'ES';
-                document.getElementById('langToggle').textContent = toggleLabel;
-                document.getElementById('langToggleMobile').textContent = toggleLabel;
-            } catch (err) {
-                console.error('Error applying language:', err);
-            }
-        }
-
-        function toggleLanguage() {
-            applyLanguage(currentLang === 'es' ? 'en' : 'es');
-        }
-
-        document.getElementById('langToggle').addEventListener('click', toggleLanguage);
-        document.getElementById('langToggleMobile').addEventListener('click', toggleLanguage);
-
-        // Mobile Navigation Menu Controls
-        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-        const mobileMenu = document.getElementById('mobileMenu');
-
-        mobileMenuBtn.addEventListener('click', () => {
-            const isHidden = mobileMenu.classList.toggle('hidden');
-            mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+        window.YakanaUI.createI18nController({
+            translations,
+            defaultLang: 'es'
         });
-
-        function closeMobileMenu() {
-            mobileMenu.classList.add('hidden');
-            mobileMenuBtn.setAttribute('aria-expanded', 'false');
-        }
+        window.YakanaUI.initMobileMenu();
     </script>
 
     <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a94a86b435354fa0a56f098cf63277b2"}'></script><!-- End Cloudflare Web Analytics -->
